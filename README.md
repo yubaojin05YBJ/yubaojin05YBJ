@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+- 🌱 I’m currently learning python,java,machine learning and something cool.
+- 📫 How to reach me: 3403681710@qq.com
